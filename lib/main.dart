@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'login_screen.dart';
+import '../common/login.dart';
 
 void main() {
   runApp(const MutmainnApp());
